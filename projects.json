@@ -39,32 +39,6 @@
     "url": "https://twkru.github.io/showcase.github.io/"
   },
   {
-    "id": "repair",
-    "name": "Техника дома",
-    "category": "business",
-    "label": "Ремонт техники",
-    "desc": "Клиент выбирает технику, описывает поломку и собирает сообщение мастеру.",
-    "tags": [
-      "Выбор услуги",
-      "WhatsApp",
-      "Вопросы"
-    ],
-    "url": "https://twkru.github.io/local-service-demos/repair/"
-  },
-  {
-    "id": "cleaning",
-    "name": "Свежо",
-    "category": "business",
-    "label": "Химчистка мебели",
-    "desc": "Спокойный визуальный стиль и заявка с типом мебели и деталями загрязнения.",
-    "tags": [
-      "Иллюстрации",
-      "Заявка",
-      "WhatsApp"
-    ],
-    "url": "https://twkru.github.io/local-service-demos/cleaning/"
-  },
-  {
     "id": "twk",
     "name": "TwK",
     "category": "personal",
